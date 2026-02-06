@@ -40,7 +40,6 @@ python bigram.py
 python gpt.py
 ```
 
-Note: `gpt.py` will save a checkpoint `gpt_model.pth` when training completes. It's added to `.gitignore` so large binaries are not accidentally committed.
 
 ## Notes & Attribution ✨
 - This project is for educational purposes and follows the code in Andrej Karpathy's tutorial.
