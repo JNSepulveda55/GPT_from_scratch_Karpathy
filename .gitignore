@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Editor folders
+.vscode/
+
+# Model and generated outputs
+gpt_model.pth
+generated_text.txt
+
+# Pip
+pip-log.txt
+
+# pytest
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+
+# other
+*.log
+*.bak
